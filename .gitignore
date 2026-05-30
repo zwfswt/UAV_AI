@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+data/chunks/*
+data/results/*
+data/uploads/*
+data/workspaces/*
+
+!data/chunks/.gitkeep
+!data/results/.gitkeep
+!data/uploads/.gitkeep
+!data/workspaces/.gitkeep
+
+# Database
+data/*.db
+data/*.db-*
+
+# Environment
+.env
+
+# Logs
+*.log
